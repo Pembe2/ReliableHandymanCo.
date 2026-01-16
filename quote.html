@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reliable Handyman Co. | Get a Quote</title>
+  <meta name="description" content="Request a quote or callback for handyman services." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Go to home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Reliable Handyman Co.</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">
+          <span class="sr-only">Toggle navigation</span>
+          <span aria-hidden="true">☰</span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="index.html#pricing">Pricing</a>
+          <a class="nav-link" href="index.html#reviews">Reviews</a>
+          <a class="nav-link nav-cta is-active" href="quote.html">Get a Quote</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h1 class="h2">Get a quote or request a callback</h1>
+            <p class="muted">
+              Provide a few details and we’ll respond within one business day. Add photos/links in the notes field.
+            </p>
+          </div>
+          <a class="btn btn-ghost" href="index.html">← Back to Home</a>
+        </div>
+
+        <div class="form-layout">
+          <form class="card form-card" id="quoteForm" novalidate>
+            <h2 class="h3">Your information</h2>
+
+            <div class="field-grid">
+              <div class="field">
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Jane Doe" required />
+                <div class="field-error" data-error-for="name"></div>
+              </div>
+
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+49 151 23456789" required />
+                <div class="field-error" data-error-for="phone"></div>
+              </div>
+
+              <div class="field">
+                <label for="email">Email (optional)</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="jane@email.com" />
+                <div class="field-error" data-error-for="email"></div>
+              </div>
+
+              <div class="field">
+                <label for="preferred">Preferred contact</label>
+                <select id="preferred" name="preferred" required>
+                  <option value="">Select…</option>
+                  <option value="Call">Call</option>
+                  <option value="Text">Text</option>
+                  <option value="Email">Email</option>
+                </select>
+                <div class="field-error" data-error-for="preferred"></div>
+              </div>
+            </div>
+
+            <hr class="hr" />
+
+            <h2 class="h3">Job details</h2>
+
+            <div class="field-grid">
+              <div class="field">
+                <label for="jobType">Job type</label>
+                <select id="jobType" name="jobType" required>
+                  <option value="">Select…</option>
+                  <option>TV Mounting</option>
+                  <option>Furniture Assembly</option>
+                  <option>Drywall Patch</option>
+                  <option>Door / Lock Adjustment</option>
+                  <option>Caulking / Sealing</option>
+                  <option>Ceiling Fan / Light Fixture (replace)</option>
+                  <option>Toilet / Faucet (replace)</option>
+                  <option>Shelving / Curtain Rod Install</option>
+                  <option>Other</option>
+                </select>
+                <div class="field-error" data-error-for="jobType"></div>
+              </div>
+
+              <div class="field">
+                <label for="urgency">When do you need it?</label>
+                <select id="urgency" name="urgency" required>
+                  <option value="">Select…</option>
+                  <option>This week</option>
+                  <option>Next 1–2 weeks</option>
+                  <option>Flexible</option>
+                </select>
+                <div class="field-error" data-error-for="urgency"></div>
+              </div>
+
+              <div class="field">
+                <label for="address">Service address</label>
+                <input id="address" name="address" type="text" autocomplete="street-address" placeholder="Street, City" required />
+                <div class="field-error" data-error-for="address"></div>
+              </div>
+
+              <div class="field">
+                <label for="budget">Budget range (optional)</label>
+                <select id="budget" name="budget">
+                  <option value="">Select…</option>
+                  <option>Under 100</option>
+                  <option>100–250</option>
+                  <option>250–500</option>
+                  <option>500+</option>
+                </select>
+              </div>
+
+              <div class="field field-wide">
+                <label for="details">Describe the job</label>
+                <textarea id="details" name="details" rows="6" placeholder="What needs to be done? Include dimensions, model numbers, and any constraints. Paste photo links if you have them." required></textarea>
+                <div class="field-error" data-error-for="details"></div>
+              </div>
+            </div>
+
+            <div class="consent">
+              <label class="checkbox">
+                <input type="checkbox" id="consent" name="consent" required />
+                <span>I agree to be contacted about this request.</span>
+              </label>
+              <div class="field-error" data-error-for="consent"></div>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Submit request</button>
+              <button class="btn btn-ghost" type="reset">Clear</button>
+            </div>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+
+          <aside class="card side-card">
+            <h2 class="h3">What happens next</h2>
+            <ul class="bullets">
+              <li>We confirm your scope and timing.</li>
+              <li>You receive a quote (or a call/text if you requested).</li>
+              <li>We schedule and complete the job.</li>
+            </ul>
+
+            <div class="note">
+              <strong>For fastest quotes:</strong> Include photos and measurements.
+            </div>
+
+            <hr class="hr" />
+
+            <h3 class="h4">Contact</h3>
+            <p class="muted">
+              Phone: (555) 123-4567<br />
+              Email: hello@reliablehandyman.example
+            </p>
+
+            <p class="muted small">
+              Replace the placeholders above with your real contact details before publishing.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="muted">© <span id="year"></span> Reliable Handyman Co. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#reviews">Reviews</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
